@@ -3,12 +3,12 @@
 
 * **Nama:** Gabriel Wikrama Pangestu
 * **NIM:** 250403010011
-* **Kelas:** [Truktur Data]
+* **Kelas:** [A]
 
 ---
 
 ## Hasil Eksekusi Program & Unit Test
-*(Tempelkan screenshot hasil running `praktikum_09.py` dan `unittest` di sini, misalnya dengan mengunggah gambar ke folder `pertemuan-09` lalu menuliskan `![Hasil Eksekusi](nama_file_screenshot.png)`)*
+![Hasil Eksekusi](hasil_eksekusi.png)
 
 ---
 
