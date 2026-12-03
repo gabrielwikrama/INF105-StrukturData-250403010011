@@ -3,7 +3,7 @@
 
 * **Nama:** Gabriel Wikrama Pangestu
 * **NIM:** 250403010011
-* **Kelas:** [A]
+* **Kelas:** [B]
 
 ---
 
