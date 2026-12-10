@@ -2,19 +2,14 @@
 
 * **Nama:** Gabriel Wikrama Pangestu
 * **NIM:** 250403010011
-* **Kelas:** B *(sesuaikan dengan kelasmu)*
+* **Kelas:** B
 * **Mata Kuliah:** INF 105 - Struktur Data
 
 ---
 
 ## Hasil Eksekusi Program & Unit Test
 
-### 1. Eksekusi `praktikum_10.py`
-![Output Praktikum 10](./screenshot_praktikum.png)
-
-### 2. Eksekusi `test_praktikum_10.py` (`unittest`)
-![Output Unittest](./screenshot_unittest.png)
-
+![Output Praktikum 10 dan Unittest](./screenshot_output.png)
 ---
 
 ## Jawaban Pertanyaan Analisis
